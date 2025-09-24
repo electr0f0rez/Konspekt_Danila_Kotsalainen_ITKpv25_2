@@ -1,0 +1,2 @@
+# Konspekt_Danila_Kotsalainen_ITKpv25_2
+minu konspekt
